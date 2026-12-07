@@ -2,255 +2,244 @@
   {
     "name": "台積電",
     "oldWeight": "15.92%",
-    "newWeight": "15.92%",
-    "weightChange": "- +0.00%",
+    "newWeight": "16.48%",
+    "weightChange": "▲ +0.56%",
     "oldShares": "20,216,000",
     "newShares": "20,216,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "聯發科",
     "oldWeight": "8.82%",
-    "newWeight": "8.82%",
-    "weightChange": "- +0.00%",
+    "newWeight": "9.33%",
+    "weightChange": "▲ +0.51%",
     "oldShares": "6,576,000",
     "newShares": "6,576,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "台光電",
     "oldWeight": "8.46%",
-    "newWeight": "8.46%",
-    "weightChange": "- +0.00%",
+    "newWeight": "8.33%",
+    "weightChange": "▼ -0.13%",
     "oldShares": "5,432,000",
     "newShares": "5,432,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "奇鋐",
     "oldWeight": "7.69%",
-    "newWeight": "7.69%",
-    "weightChange": "- +0.00%",
+    "newWeight": "7.57%",
+    "weightChange": "▼ -0.12%",
     "oldShares": "7,732,000",
     "newShares": "7,732,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "欣興",
-    "oldWeight": "5.72%",
-    "newWeight": "5.72%",
-    "weightChange": "- +0.00%",
-    "oldShares": "20,843,000",
-    "newShares": "20,843,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "日月光投控",
     "oldWeight": "5.53%",
-    "newWeight": "5.53%",
-    "weightChange": "- +0.00%",
+    "newWeight": "5.66%",
+    "weightChange": "▲ +0.13%",
     "oldShares": "27,417,000",
     "newShares": "27,417,000",
     "sharesChange": "+0",
+    "isPositive": true,
+    "isNeutral": false
+  },
+  {
+    "name": "欣興",
+    "oldWeight": "5.72%",
+    "newWeight": "5.64%",
+    "weightChange": "▼ -0.08%",
+    "oldShares": "20,843,000",
+    "newShares": "20,843,000",
+    "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "旺矽",
     "oldWeight": "4.86%",
-    "newWeight": "4.86%",
-    "weightChange": "- +0.00%",
+    "newWeight": "4.78%",
+    "weightChange": "▼ -0.08%",
     "oldShares": "2,813,000",
     "newShares": "2,813,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "健策",
     "oldWeight": "4.69%",
-    "newWeight": "4.69%",
-    "weightChange": "- +0.00%",
+    "newWeight": "4.62%",
+    "weightChange": "▼ -0.07%",
     "oldShares": "2,639,000",
     "newShares": "2,639,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "智邦",
     "oldWeight": "4.39%",
-    "newWeight": "4.39%",
-    "weightChange": "- +0.00%",
+    "newWeight": "4.47%",
+    "weightChange": "▲ +0.08%",
     "oldShares": "8,056,000",
     "newShares": "8,056,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "台達電",
     "oldWeight": "3.39%",
-    "newWeight": "3.39%",
-    "weightChange": "- +0.00%",
+    "newWeight": "3.34%",
+    "weightChange": "▼ -0.05%",
     "oldShares": "8,106,000",
     "newShares": "8,106,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "國巨*",
     "oldWeight": "3.15%",
-    "newWeight": "3.15%",
-    "weightChange": "- +0.00%",
+    "newWeight": "3.23%",
+    "weightChange": "▲ +0.08%",
     "oldShares": "23,519,000",
     "newShares": "23,519,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "金像電",
-    "oldWeight": "2.79%",
-    "newWeight": "2.79%",
-    "weightChange": "- +0.00%",
-    "oldShares": "9,220,000",
-    "newShares": "9,220,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "創意",
     "oldWeight": "2.76%",
-    "newWeight": "2.76%",
-    "weightChange": "- +0.00%",
+    "newWeight": "2.9%",
+    "weightChange": "▲ +0.14%",
     "oldShares": "1,177,000",
     "newShares": "1,177,000",
     "sharesChange": "+0",
+    "isPositive": true,
+    "isNeutral": false
+  },
+  {
+    "name": "金像電",
+    "oldWeight": "2.79%",
+    "newWeight": "2.75%",
+    "weightChange": "▼ -0.04%",
+    "oldShares": "9,220,000",
+    "newShares": "9,220,000",
+    "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "貿聯-KY",
     "oldWeight": "2.63%",
-    "newWeight": "2.63%",
-    "weightChange": "- +0.00%",
+    "newWeight": "2.59%",
+    "weightChange": "▼ -0.04%",
     "oldShares": "4,539,848",
     "newShares": "4,539,848",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "台燿",
     "oldWeight": "2.12%",
-    "newWeight": "2.12%",
-    "weightChange": "- +0.00%",
+    "newWeight": "2.09%",
+    "weightChange": "▼ -0.03%",
     "oldShares": "7,342,000",
     "newShares": "7,342,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "聯電",
     "oldWeight": "1.93%",
-    "newWeight": "1.93%",
-    "weightChange": "- +0.00%",
+    "newWeight": "2%",
+    "weightChange": "▲ +0.07%",
     "oldShares": "60,392,000",
     "newShares": "60,392,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "富世達",
-    "oldWeight": "1.24%",
-    "newWeight": "1.24%",
-    "weightChange": "- +0.00%",
-    "oldShares": "1,877,000",
-    "newShares": "1,877,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "景碩",
     "oldWeight": "1.24%",
-    "newWeight": "1.24%",
-    "weightChange": "- +0.00%",
+    "newWeight": "1.22%",
+    "weightChange": "▼ -0.02%",
     "oldShares": "6,155,000",
     "newShares": "6,155,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
-    "name": "信驊",
-    "oldWeight": "0.88%",
-    "newWeight": "0.88%",
-    "weightChange": "- +0.00%",
-    "oldShares": "206,900",
-    "newShares": "206,900",
+    "name": "富世達",
+    "oldWeight": "1.24%",
+    "newWeight": "1.22%",
+    "weightChange": "▼ -0.02%",
+    "oldShares": "1,877,000",
+    "newShares": "1,877,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "緯穎",
     "oldWeight": "0.85%",
-    "newWeight": "0.85%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.87%",
+    "weightChange": "▲ +0.02%",
     "oldShares": "1,582,561",
     "newShares": "1,582,561",
     "sharesChange": "+0",
+    "isPositive": true,
+    "isNeutral": false
+  },
+  {
+    "name": "信驊",
+    "oldWeight": "0.88%",
+    "newWeight": "0.86%",
+    "weightChange": "▼ -0.02%",
+    "oldShares": "206,900",
+    "newShares": "206,900",
+    "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "緯創",
     "oldWeight": "0.82%",
-    "newWeight": "0.82%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.85%",
+    "weightChange": "▲ +0.03%",
     "oldShares": "14,258,000",
     "newShares": "14,258,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "京元電子",
     "oldWeight": "0.56%",
-    "newWeight": "0.56%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.55%",
+    "weightChange": "▼ -0.01%",
     "oldShares": "7,956,450",
     "newShares": "7,956,450",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "高力",
-    "oldWeight": "0.45%",
-    "newWeight": "0.45%",
-    "weightChange": "- +0.00%",
-    "oldShares": "981,000",
-    "newShares": "981,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "精測",
@@ -264,15 +253,26 @@
     "isNeutral": true
   },
   {
+    "name": "高力",
+    "oldWeight": "0.45%",
+    "newWeight": "0.44%",
+    "weightChange": "▼ -0.01%",
+    "oldShares": "981,000",
+    "newShares": "981,000",
+    "sharesChange": "+0",
+    "isPositive": false,
+    "isNeutral": false
+  },
+  {
     "name": "鴻海",
     "oldWeight": "0.36%",
-    "newWeight": "0.36%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.38%",
+    "weightChange": "▲ +0.02%",
     "oldShares": "4,637,000",
     "newShares": "4,637,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "欣銓",
@@ -288,46 +288,46 @@
   {
     "name": "同欣電",
     "oldWeight": "0.27%",
-    "newWeight": "0.27%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.26%",
+    "weightChange": "▼ -0.01%",
     "oldShares": "3,510,000",
     "newShares": "3,510,000",
     "sharesChange": "+0",
     "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "嘉澤",
-    "oldWeight": "0.21%",
-    "newWeight": "0.21%",
-    "weightChange": "- +0.00%",
-    "oldShares": "372,000",
-    "newShares": "372,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isNeutral": false
   },
   {
     "name": "中信金",
     "oldWeight": "0.21%",
-    "newWeight": "0.21%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.22%",
+    "weightChange": "▲ +0.01%",
     "oldShares": "9,355,000",
     "newShares": "9,355,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
+  },
+  {
+    "name": "嘉澤",
+    "oldWeight": "0.21%",
+    "newWeight": "0.22%",
+    "weightChange": "▲ +0.01%",
+    "oldShares": "372,000",
+    "newShares": "372,000",
+    "sharesChange": "+0",
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "長榮航",
     "oldWeight": "0.19%",
-    "newWeight": "0.19%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.2%",
+    "weightChange": "▲ +0.01%",
     "oldShares": "11,951,000",
     "newShares": "11,951,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "台表科",
@@ -352,23 +352,23 @@
     "isNeutral": true
   },
   {
+    "name": "中砂",
+    "oldWeight": "0.09%",
+    "newWeight": "0.1%",
+    "weightChange": "▲ +0.01%",
+    "oldShares": "350,000",
+    "newShares": "350,000",
+    "sharesChange": "+0",
+    "isPositive": true,
+    "isNeutral": false
+  },
+  {
     "name": "精成科",
     "oldWeight": "0.1%",
     "newWeight": "0.1%",
     "weightChange": "- +0.00%",
     "oldShares": "3,921,000",
     "newShares": "3,921,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "中砂",
-    "oldWeight": "0.09%",
-    "newWeight": "0.09%",
-    "weightChange": "- +0.00%",
-    "oldShares": "350,000",
-    "newShares": "350,000",
     "sharesChange": "+0",
     "isPositive": false,
     "isNeutral": true
@@ -398,13 +398,13 @@
   {
     "name": "光寶科",
     "oldWeight": "0.04%",
-    "newWeight": "0.04%",
-    "weightChange": "- +0.00%",
+    "newWeight": "0.05%",
+    "weightChange": "▲ +0.01%",
     "oldShares": "592,000",
     "newShares": "592,000",
     "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
+    "isPositive": true,
+    "isNeutral": false
   },
   {
     "name": "華通",
@@ -413,28 +413,6 @@
     "weightChange": "- +0.00%",
     "oldShares": "501,000",
     "newShares": "501,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "中鋼",
-    "oldWeight": "0.03%",
-    "newWeight": "0.03%",
-    "weightChange": "- +0.00%",
-    "oldShares": "5,163,000",
-    "newShares": "5,163,000",
-    "sharesChange": "+0",
-    "isPositive": false,
-    "isNeutral": true
-  },
-  {
-    "name": "亞德客-KY",
-    "oldWeight": "0.03%",
-    "newWeight": "0.03%",
-    "weightChange": "- +0.00%",
-    "oldShares": "78,000",
-    "newShares": "78,000",
     "sharesChange": "+0",
     "isPositive": false,
     "isNeutral": true
@@ -451,12 +429,45 @@
     "isNeutral": true
   },
   {
+    "name": "亞德客-KY",
+    "oldWeight": "0.03%",
+    "newWeight": "0.03%",
+    "weightChange": "- +0.00%",
+    "oldShares": "78,000",
+    "newShares": "78,000",
+    "sharesChange": "+0",
+    "isPositive": false,
+    "isNeutral": true
+  },
+  {
+    "name": "中鋼",
+    "oldWeight": "0.03%",
+    "newWeight": "0.03%",
+    "weightChange": "- +0.00%",
+    "oldShares": "5,163,000",
+    "newShares": "5,163,000",
+    "sharesChange": "+0",
+    "isPositive": false,
+    "isNeutral": true
+  },
+  {
     "name": "智伸科",
     "oldWeight": "0.01%",
     "newWeight": "0.01%",
     "weightChange": "- +0.00%",
     "oldShares": "140,000",
     "newShares": "140,000",
+    "sharesChange": "+0",
+    "isPositive": false,
+    "isNeutral": true
+  },
+  {
+    "name": "台玻",
+    "oldWeight": "0%",
+    "newWeight": "0%",
+    "weightChange": "- +0.00%",
+    "oldShares": "1,000",
+    "newShares": "1,000",
     "sharesChange": "+0",
     "isPositive": false,
     "isNeutral": true
@@ -495,7 +506,7 @@
     "isNeutral": true
   },
   {
-    "name": "台玻",
+    "name": "慧洋-KY",
     "oldWeight": "0%",
     "newWeight": "0%",
     "weightChange": "- +0.00%",
@@ -511,19 +522,19 @@
     "newWeight": "0%",
     "weightChange": "- +0.00%",
     "oldShares": "1,000",
-    "newShares": "1,000",
-    "sharesChange": "+0",
+    "newShares": "0",
+    "sharesChange": "-1,000",
     "isPositive": false,
     "isNeutral": true
   },
   {
-    "name": "慧洋-KY",
+    "name": "強茂",
     "oldWeight": "0%",
     "newWeight": "0%",
     "weightChange": "- +0.00%",
-    "oldShares": "1,000",
-    "newShares": "1,000",
-    "sharesChange": "+0",
+    "oldShares": "0",
+    "newShares": "5,000",
+    "sharesChange": "+5,000",
     "isPositive": false,
     "isNeutral": true
   },
